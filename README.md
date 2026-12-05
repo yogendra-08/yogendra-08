@@ -16,7 +16,7 @@
   <a href="https://www.linkedin.com/in/yogendra-bhange" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://yogedra-portfolio.netlify.app/" target="_blank">
+  <a href="https://yogi08-portfolio.netlify.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-1e1e1e?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
@@ -470,7 +470,7 @@
 
 | 📧 Email | 🌐 Portfolio | 🐙 GitHub | 💼 LinkedIn |
 |---|---|---|---|
-| [yogendrabhange@gmail.com](mailto:yogendrabhange@gmail.com) | [yogedra-portfolio.netlify.app](https://yogedra-portfolio.netlify.app/) | [yogendra-08](https://github.com/yogendra-08) | [Yogendra Bhange](https://www.linkedin.com/in/yogendra-bhange) |
+| [yogendrabhange@gmail.com](mailto:yogendrabhange@gmail.com) | [yogedra-portfolio.netlify.app](https://yogi08-portfolio.netlify.app/) | [yogendra-08](https://github.com/yogendra-08) | [Yogendra Bhange](https://www.linkedin.com/in/yogendra-bhange) |
 
 </div>
 
