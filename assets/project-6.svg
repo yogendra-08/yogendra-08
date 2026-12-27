@@ -6,6 +6,6 @@
 <rect x="26" y="112" width="68" height="26" rx="3" fill="#d6ad4a"/>
 <text x="60" y="129" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="2" font-weight="800" fill="#120d04">REPO</text>
 
-<text x="416" y="130" text-anchor="end" font-family="ui-monospace,'SFMono-Regular','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1.5" fill="#6b6250"></text>
+<text x="416" y="130" text-anchor="end" font-family="ui-monospace,'SFMono-Regular','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1.5" fill="#6b6250">PYTHON  ·  5 STARS</text>
 <rect x=".5" y=".5" width="439" height="149" rx="6" fill="none" stroke="#d6ad4a" stroke-opacity=".28"/>
 </svg>
