@@ -1,0 +1,42 @@
+name: Update profile city and koi pond
+
+on:
+  schedule:
+    - cron: "30 0 * * *"   # every day at 00:30 UTC (06:00 in India)
+  workflow_dispatch:        # Actions tab -> Run workflow
+  push:
+    paths:
+      - "profile.json"
+      - "build.py"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild panels, city and koi pond from live GitHub data
+        env:
+          # Default token reads your public data. To also count PRIVATE work,
+          # add a classic PAT (scope: read:user) as repo secret PROFILE_TOKEN.
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python3 build.py --fetch
+
+      - name: Commit changes
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets data/stats.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "chore: refresh contribution city and koi pond"
+            git push
+          fi

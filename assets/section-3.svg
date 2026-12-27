@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="66" viewBox="0 0 900 66" role="img" aria-label="Certifications"><title>Certifications</title><style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style><defs><linearGradient id="l1" x1="0" x2="1"><stop offset="0" stop-color="#d6ad4a" stop-opacity="0"/><stop offset="1" stop-color="#d6ad4a"/></linearGradient>
+<linearGradient id="l2" x1="1" x2="0"><stop offset="0" stop-color="#d6ad4a" stop-opacity="0"/><stop offset="1" stop-color="#d6ad4a"/></linearGradient>
+<linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff6d0"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect x="102.4" y="32" width="190.0" height="1" fill="url(#l1)"/>
+<rect x="607.6" y="32" width="190.0" height="1" fill="url(#l2)"/>
+<rect x="597.6" y="31" width="40" height="3" fill="url(#gl)" opacity=".9"><animate attributeName="x" values="607.6;757.6;607.6" dur="6s" repeatCount="indefinite"/></rect>
+<text x="450" y="43" text-anchor="middle" font-family="Georgia,'Times New Roman','DejaVu Serif',serif" font-size="31" font-style="italic" fill="#f3ead8"><tspan font-family="ui-monospace,'SFMono-Regular','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="4" fill="#d6ad4a" font-style="normal">03  </tspan>Certifications</text>
+</svg>
