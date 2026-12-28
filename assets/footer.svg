@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" role="img" aria-label="Footer"><title>Footer</title><style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style><path d="M30 20H870" stroke="#8ccdff" stroke-opacity=".6" stroke-dasharray="5 5" fill="none"><animate attributeName="stroke-dashoffset" values="10;0" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M30 13V27M870 13V27" stroke="#5cf2c8" stroke-width="1.5"/>
+<text x="450" y="48" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10.5" letter-spacing="3" fill="#82aed0">END OF DRAWING  ·  YOGENDRA BHANGE  ·  HANDCRAFTED SVG  ·  REFRESHED DAILY</text>
+</svg>

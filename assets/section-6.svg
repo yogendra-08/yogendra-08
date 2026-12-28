@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-label="Featured Projects"><title>Featured Projects</title><style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style><rect x="30.5" y="12.5" width="62" height="30" fill="none" stroke="#5cf2c8" stroke-width="1.6"/>
+<text x="61.5" y="33" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="14" font-weight="800" letter-spacing="1" fill="#5cf2c8">S-06</text>
+<text x="108" y="34" font-family="ui-monospace,'SFMono-Regular','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="19" font-weight="800" letter-spacing="3.4" fill="#e4f3ff">FEATURED PROJECTS</text>
+<path d="M379 28H760" stroke="#8ccdff" stroke-opacity=".7" stroke-dasharray="5 5" fill="none"><animate attributeName="stroke-dashoffset" values="10;0" dur="1.2s" repeatCount="indefinite"/></path>
+<text x="870" y="32" text-anchor="end" font-family="ui-monospace,'SFMono-Regular','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10.5" letter-spacing="2" fill="#82aed0">ASSEMBLIES</text>
+</svg>

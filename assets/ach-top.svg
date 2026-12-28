@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="22" viewBox="0 0 900 22" role="img" aria-label=""><title></title><style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style><path d="M30 11H870" stroke="#8ccdff" stroke-opacity=".6" stroke-dasharray="5 5" fill="none"><animate attributeName="stroke-dashoffset" values="10;0" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M30 4V18M870 4V18" stroke="#5cf2c8" stroke-width="1.5"/>
+</svg>
