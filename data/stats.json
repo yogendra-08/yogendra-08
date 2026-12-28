@@ -32,14 +32,14 @@
    "forks": 0
   }
  },
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "login": "yogendra-08",
- "followers": 76,
- "public_repos": 91,
+ "followers": 75,
+ "public_repos": 92,
  "stars": 230,
  "forks": 12,
- "commits": 488,
- "prs": 65,
+ "commits": 468,
+ "prs": 61,
  "days": [
   {
    "date": "2025-12-28",
@@ -1499,7 +1499,11 @@
   },
   {
    "date": "2026-12-27",
-   "count": 44
+   "count": 47
+  },
+  {
+   "date": "2026-12-28",
+   "count": 7
   }
  ],
  "languages": [
@@ -1512,24 +1516,24 @@
    "weight": 3112699
   },
   {
+   "name": "HTML",
+   "weight": 2867138
+  },
+  {
    "name": "TeX",
    "weight": 1001769
   },
   {
    "name": "Python",
-   "weight": 564475
-  },
-  {
-   "name": "HTML",
-   "weight": 518089
-  },
-  {
-   "name": "CSS",
-   "weight": 248909
+   "weight": 636754
   },
   {
    "name": "JavaScript",
-   "weight": 216237
+   "weight": 261617
+  },
+  {
+   "name": "CSS",
+   "weight": 249042
   },
   {
    "name": "Makefile",
@@ -1564,8 +1568,16 @@
    "weight": 1218
   },
   {
+   "name": "Shell",
+   "weight": 568
+  },
+  {
    "name": "C",
    "weight": 343
+  },
+  {
+   "name": "Batchfile",
+   "weight": 197
   }
  ],
  "languages_by": "code size",
