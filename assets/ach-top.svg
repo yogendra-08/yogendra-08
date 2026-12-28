@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="22" viewBox="0 0 900 22" role="img" aria-label=""><title></title><style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style><defs><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#d6ad4a" stop-opacity="0"/><stop offset=".5" stop-color="#d6ad4a"/><stop offset="1" stop-color="#d6ad4a" stop-opacity="0"/></linearGradient></defs>
-<rect x="30" y="10.5" width="840" height="1" fill="url(#a)"/>
-<g transform="translate(450 11) rotate(45)"><rect x="-4" y="-4" width="8" height="8" fill="#d6ad4a"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/></rect></g>
-</svg>
