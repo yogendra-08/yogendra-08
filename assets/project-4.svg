@@ -7,6 +7,6 @@
 <rect x="22.5" y="112.5" width="70" height="26" fill="#5cf2c8"/>
 <text x="57.5" y="129.5" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" letter-spacing="2" font-weight="800" fill="#04101e">REPO</text>
 
-<text x="422" y="130" text-anchor="end" font-family="ui-monospace,'SFMono-Regular','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9.5" letter-spacing="1.5" fill="#587f9f"></text>
+<text x="422" y="130" text-anchor="end" font-family="ui-monospace,'SFMono-Regular','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9.5" letter-spacing="1.5" fill="#587f9f">PYTHON  ·  4 STARS</text>
 <rect x=".5" y=".5" width="439" height="149" fill="none" stroke="#8ccdff" stroke-opacity=".5" stroke-width="1.4"/><path d="M1 10V1H10 M430 1H439V10 M1 140V149H10 M430 149H439V140" fill="none" stroke="#5cf2c8" stroke-width="2"/>
 </svg>
